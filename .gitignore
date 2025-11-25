@@ -1,4 +1,7 @@
 # Byte-compiled / optimized / DLL files
+**/venv/**
+frontend/node_modules/**
+
 __pycache__/
 *.py[codz]
 *$py.class
@@ -205,3 +208,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Project specific
+media/
+backend/staticfiles/
+frontend/node_modules/
+frontend/build/
+.DS_Store
